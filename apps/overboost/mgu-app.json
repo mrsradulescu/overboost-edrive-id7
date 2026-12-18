@@ -20,6 +20,7 @@
   "src/app_edrive_range.js",
   "src/app_edrive_volt12.js",
   "src/app_engine_auto.js",
+  "src/app_engine_cancel_hold.js",
   "src/app_engine_flap.js",
   "src/app_engine_main.js",
   "src/app_engine_ui.js",
