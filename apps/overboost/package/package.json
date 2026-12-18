@@ -1,6 +1,6 @@
 {
   "name": "overboost",
-  "version": "1.8.0",
+  "version": "1.8.1",
   "description": "M Vitals, eDrive (plug-in hybrid), Drag Timer, Fault Scanner and Engine Config in one app",
   "main": "javascript/runner.js",
   "private": false,
