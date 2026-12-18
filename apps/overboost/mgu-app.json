@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "id": "overboost",
- "version": "1.8.1",
+ "version": "1.8.2",
  "tree": "package",
  "modules": [
   "src/ob_main.js",
